@@ -1,0 +1,2558 @@
+{
+	"info": {
+		"_postman_id": "473fb979-8f30-44f7-ba0e-b8bf70d0f3bf",
+		"name": "nuxtjs_ecommerce",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "4004145"
+	},
+	"item": [
+		{
+			"name": "Admin Panel",
+			"item": [
+				{
+					"name": "Category",
+					"item": [
+						{
+							"name": "Get Category",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "28|GuM3qUpHW9wLWZ68oc8DbcMf7v2avtH7AWJz5chs",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/categories/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"categories",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Create Category",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "28|GuM3qUpHW9wLWZ68oc8DbcMf7v2avtH7AWJz5chs",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "parent_id",
+											"value": "2",
+											"type": "text"
+										},
+										{
+											"key": "name",
+											"value": "برگر بوقلمون 2",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/categories",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"categories"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update Category",
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "parent_id",
+											"value": "0",
+											"type": "text"
+										},
+										{
+											"key": "name",
+											"value": "پیتزا",
+											"type": "text"
+										},
+										{
+											"key": "description",
+											"value": "",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/categories/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"categories",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Delete Category",
+							"request": {
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": []
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/categories/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"categories",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "12"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Categories",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "60|BgQfvsJ6ivu7y7AUc3OknpRwMgzXmQIYPlQ5qHIJ",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/categories",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"categories"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Coupon",
+					"item": [
+						{
+							"name": "Get Coupon",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "28|GuM3qUpHW9wLWZ68oc8DbcMf7v2avtH7AWJz5chs",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/coupons/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"coupons",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Create Coupon",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "28|GuM3qUpHW9wLWZ68oc8DbcMf7v2avtH7AWJz5chs",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "code",
+											"value": "12345",
+											"type": "text"
+										},
+										{
+											"key": "percentage",
+											"value": "5",
+											"type": "text"
+										},
+										{
+											"key": "expired_at",
+											"value": "2022-05-31 16:37:59",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/coupons",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"coupons"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update Coupon",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "28|GuM3qUpHW9wLWZ68oc8DbcMf7v2avtH7AWJz5chs",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "code",
+											"value": "1236",
+											"type": "text"
+										},
+										{
+											"key": "percentage",
+											"value": "6",
+											"type": "text"
+										},
+										{
+											"key": "expired_at",
+											"value": "2022-05-31 17:37:59",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/coupons/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"coupons",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "2"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Delete Coupon",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "28|GuM3qUpHW9wLWZ68oc8DbcMf7v2avtH7AWJz5chs",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": []
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/coupons/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"coupons",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "12"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Coupons",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "28|GuM3qUpHW9wLWZ68oc8DbcMf7v2avtH7AWJz5chs",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/coupons",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"coupons"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "User",
+					"item": [
+						{
+							"name": "Get Users",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "60|BgQfvsJ6ivu7y7AUc3OknpRwMgzXmQIYPlQ5qHIJ",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/users",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"users"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get User",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "60|BgQfvsJ6ivu7y7AUc3OknpRwMgzXmQIYPlQ5qHIJ",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/users/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"users",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "3"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Create User",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "60|BgQfvsJ6ivu7y7AUc3OknpRwMgzXmQIYPlQ5qHIJ",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "name",
+											"value": "k",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "k@gmail.com",
+											"type": "text",
+											"disabled": true
+										},
+										{
+											"key": "cellphone",
+											"value": "09185236698",
+											"type": "text"
+										},
+										{
+											"key": "password",
+											"value": "123",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/users",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"users"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Delete User",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "60|BgQfvsJ6ivu7y7AUc3OknpRwMgzXmQIYPlQ5qHIJ",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": []
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/users/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"users",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "23"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update User",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "28|GuM3qUpHW9wLWZ68oc8DbcMf7v2avtH7AWJz5chs",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "name",
+											"value": "پیتزا",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "test@gmail.com",
+											"type": "text"
+										},
+										{
+											"key": "cellphone",
+											"value": "",
+											"type": "text"
+										},
+										{
+											"key": "password",
+											"value": "",
+											"type": "text",
+											"disabled": true
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/users/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"users",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Product",
+					"item": [
+						{
+							"name": "Get Products",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "60|BgQfvsJ6ivu7y7AUc3OknpRwMgzXmQIYPlQ5qHIJ",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/products",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"products"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Product",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "60|BgQfvsJ6ivu7y7AUc3OknpRwMgzXmQIYPlQ5qHIJ",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/products/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"products",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "22"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Create Product",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "60|BgQfvsJ6ivu7y7AUc3OknpRwMgzXmQIYPlQ5qHIJ",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "name",
+											"value": "پیتزا مخصوص تست",
+											"type": "text"
+										},
+										{
+											"key": "category_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "primary_image",
+											"type": "file",
+											"src": "/E:/Nextjs/ecommerce-project/images/b1.jpg"
+										},
+										{
+											"key": "description",
+											"value": "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است",
+											"type": "text"
+										},
+										{
+											"key": "status",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "price",
+											"value": "16500",
+											"type": "text"
+										},
+										{
+											"key": "quantity",
+											"value": "10",
+											"type": "text"
+										},
+										{
+											"key": "sale_price",
+											"value": "",
+											"type": "text"
+										},
+										{
+											"key": "date_on_sale_from",
+											"value": "",
+											"type": "text"
+										},
+										{
+											"key": "date_on_sale_to",
+											"value": "",
+											"type": "text"
+										},
+										{
+											"key": "images[0]",
+											"type": "file",
+											"src": "/E:/Nextjs/ecommerce-project/images/b1.jpg"
+										},
+										{
+											"key": "images[1]",
+											"type": "file",
+											"src": "/E:/Nextjs/ecommerce-project/images/b2.jpg"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/products",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"products"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update Product",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "60|BgQfvsJ6ivu7y7AUc3OknpRwMgzXmQIYPlQ5qHIJ",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "name",
+											"value": "پیتزا رست بیف",
+											"type": "text"
+										},
+										{
+											"key": "category_id",
+											"value": "1",
+											"type": "text",
+											"disabled": true
+										},
+										{
+											"key": "primary_image",
+											"type": "file",
+											"src": "/E:/Nextjs/ecommerce-project/images/p2.jpg",
+											"disabled": true
+										},
+										{
+											"key": "description",
+											"value": "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است",
+											"type": "text"
+										},
+										{
+											"key": "status",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "price",
+											"value": "130000",
+											"type": "text",
+											"disabled": true
+										},
+										{
+											"key": "quantity",
+											"value": "8",
+											"type": "text"
+										},
+										{
+											"key": "sale_price",
+											"value": "",
+											"type": "text"
+										},
+										{
+											"key": "date_on_sale_from",
+											"value": "",
+											"type": "text"
+										},
+										{
+											"key": "date_on_sale_to",
+											"value": "",
+											"type": "text"
+										},
+										{
+											"key": "images[0]",
+											"type": "file",
+											"src": "/E:/Nextjs/ecommerce-project/images/p5.jpg",
+											"disabled": true
+										},
+										{
+											"key": "images[1]",
+											"type": "file",
+											"src": "/E:/Nextjs/ecommerce-project/images/p7.jpg",
+											"disabled": true
+										},
+										{
+											"key": "_method",
+											"value": "PUT",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/products/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"products",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "23"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Delete Product",
+							"request": {
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/products/:id",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"products",
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "13"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Order",
+					"item": [
+						{
+							"name": "list of Orders",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "56|jVTNNQ2hdyMjRmPxMtAawEGAvhW0BBGTAU227WCN",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/orders",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"orders"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Auth",
+					"item": [
+						{
+							"name": "register",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "name",
+											"value": "{{$randomFullName}}",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "{{$randomEmail}}",
+											"type": "text"
+										},
+										{
+											"key": "password",
+											"value": "123456789",
+											"type": "text"
+										},
+										{
+											"key": "password_confirmation",
+											"value": "123456789",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "http://localhost:8000/api/register",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8000",
+									"path": [
+										"api",
+										"register"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "login",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"// pm.test(\"Status code is 200\", function () {\r",
+											"//     pm.response.to.have.status(200);\r",
+											"// });\r",
+											"\r",
+											"console.log(pm.response)\r",
+											"// pm.collectionVariables.set(\"accessToken\", \"variable_value\");"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "email",
+											"value": "ali@gmail.com",
+											"type": "text"
+										},
+										{
+											"key": "password",
+											"value": "123456789",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "http://localhost:8000/api/admin-panel/auth/login",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8000",
+									"path": [
+										"api",
+										"admin-panel",
+										"auth",
+										"login"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Me",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "22|btvgnc5LS8Q3wB1xHPrKutxaCTK16mFA0KcjOXZJ",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": []
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/auth/me",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"auth",
+										"me"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Logout",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "10|jVJKFkx8tDrpJGco0WNOdmklK2l2frIV5RR6BSXm",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": []
+								},
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/auth/logout",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"auth",
+										"logout"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Transaction",
+					"item": [
+						{
+							"name": "Chart",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "60|BgQfvsJ6ivu7y7AUc3OknpRwMgzXmQIYPlQ5qHIJ",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/transactions/chart",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"transactions",
+										"chart"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Transactions",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "29|sTLhLyo8kLm6izuvd9wvDXWvyqi5TQzYb7LhHFSY",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/admin-panel/transactions",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"admin-panel",
+										"transactions"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "App",
+			"item": [
+				{
+					"name": "Category",
+					"item": [
+						{
+							"name": "list of Categories",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/categories",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"categories"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Product",
+					"item": [
+						{
+							"name": "Get Products Tabs",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/products/products-tabs",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"products",
+										"products-tabs"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Product",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/products/:slug",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"products",
+										":slug"
+									],
+									"variable": [
+										{
+											"key": "slug",
+											"value": "پیتزا-رست-بیف"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Random Products",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/random-products?count=4",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"random-products"
+									],
+									"query": [
+										{
+											"key": "count",
+											"value": "4"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Menu",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/menu?search=پیتزا",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"menu"
+									],
+									"query": [
+										{
+											"key": "search",
+											"value": "پیتزا"
+										},
+										{
+											"key": "sortBy",
+											"value": "bestseller",
+											"disabled": true
+										},
+										{
+											"key": "category",
+											"value": "1",
+											"disabled": true
+										},
+										{
+											"key": "page",
+											"value": "29",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Order",
+					"item": [
+						{
+							"name": "Check Coupon",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "56|jVTNNQ2hdyMjRmPxMtAawEGAvhW0BBGTAU227WCN",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "code",
+											"value": "12345",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/check-coupon",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"check-coupon"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "list of Addresses from User",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "56|jVTNNQ2hdyMjRmPxMtAawEGAvhW0BBGTAU227WCN",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/user/addresses",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"user",
+										"addresses"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Payment",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "60|BgQfvsJ6ivu7y7AUc3OknpRwMgzXmQIYPlQ5qHIJ",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"cart\" : [\r\n        {\r\n            \"id\" : 5,\r\n            \"qty\" : 2\r\n        }\r\n    ],\r\n    \"coupon\" : \"\",\r\n    \"address_id\" : 3\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/payment/send",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"payment",
+										"send"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Payment Verify",
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "token",
+											"value": "cJWXrJc",
+											"type": "text"
+										},
+										{
+											"key": "status",
+											"value": "1",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/payment/verify",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"payment",
+										"verify"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Profile",
+					"item": [
+						{
+							"name": "Info",
+							"item": [
+								{
+									"name": "Info",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "54|iqdgA6kMrj89qtIo3kssCmBy9brf24ldgMF3jCiM",
+													"type": "string"
+												},
+												{
+													"key": "password",
+													"value": "{{accessToken}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/profile/info",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"profile",
+												"info"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "Edit Info",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "54|iqdgA6kMrj89qtIo3kssCmBy9brf24ldgMF3jCiM",
+													"type": "string"
+												},
+												{
+													"key": "password",
+													"value": "{{accessToken}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "urlencoded",
+											"urlencoded": [
+												{
+													"key": "name",
+													"value": "ali",
+													"type": "text"
+												},
+												{
+													"key": "email",
+													"value": "ar@gmail.com",
+													"type": "text"
+												}
+											]
+										},
+										"url": {
+											"raw": "{{baseUrl}}/profile/info/edit",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"profile",
+												"info",
+												"edit"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "Address",
+							"item": [
+								{
+									"name": "Get Addresses",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "54|iqdgA6kMrj89qtIo3kssCmBy9brf24ldgMF3jCiM",
+													"type": "string"
+												},
+												{
+													"key": "password",
+													"value": "{{accessToken}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text",
+												"disabled": true
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/profile/addresses",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"profile",
+												"addresses"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "Create Address",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "13|TZnEOBDag18vYNPaQ7OAcCY5MJYVzxAidpSmsmP1",
+													"type": "string"
+												},
+												{
+													"key": "password",
+													"value": "{{accessToken}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text",
+												"disabled": true
+											}
+										],
+										"body": {
+											"mode": "urlencoded",
+											"urlencoded": [
+												{
+													"key": "title",
+													"value": "csdc",
+													"type": "text"
+												},
+												{
+													"key": "cellphone",
+													"value": "09100000000",
+													"type": "text"
+												},
+												{
+													"key": "postal_code",
+													"value": "1234567892",
+													"type": "text"
+												},
+												{
+													"key": "province_id",
+													"value": "1",
+													"type": "text"
+												},
+												{
+													"key": "city_id",
+													"value": "1",
+													"type": "text"
+												},
+												{
+													"key": "address",
+													"value": "csdcsdc",
+													"type": "text"
+												}
+											]
+										},
+										"url": {
+											"raw": "{{baseUrl}}/profile/addresses/create",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"profile",
+												"addresses",
+												"create"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "Edit Address",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "54|iqdgA6kMrj89qtIo3kssCmBy9brf24ldgMF3jCiM",
+													"type": "string"
+												},
+												{
+													"key": "password",
+													"value": "{{accessToken}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "urlencoded",
+											"urlencoded": [
+												{
+													"key": "title",
+													"value": "hhh",
+													"type": "text"
+												},
+												{
+													"key": "cellphone",
+													"value": "09120000000",
+													"type": "text"
+												},
+												{
+													"key": "postal_code",
+													"value": "1234567892",
+													"type": "text"
+												},
+												{
+													"key": "province_id",
+													"value": "1",
+													"type": "text"
+												},
+												{
+													"key": "city_id",
+													"value": "1",
+													"type": "text"
+												},
+												{
+													"key": "address",
+													"value": "csdcsdc",
+													"type": "text"
+												},
+												{
+													"key": "address_id",
+													"value": "2",
+													"type": "text"
+												}
+											]
+										},
+										"url": {
+											"raw": "{{baseUrl}}/profile/addresses/edit",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"profile",
+												"addresses",
+												"edit"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "Delete Address",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "13|TZnEOBDag18vYNPaQ7OAcCY5MJYVzxAidpSmsmP1",
+													"type": "string"
+												},
+												{
+													"key": "password",
+													"value": "{{accessToken}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text",
+												"disabled": true
+											}
+										],
+										"body": {
+											"mode": "urlencoded",
+											"urlencoded": [
+												{
+													"key": "address_id",
+													"value": "3",
+													"type": "text"
+												}
+											]
+										},
+										"url": {
+											"raw": "{{baseUrl}}/profile/addresses/delete",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"profile",
+												"addresses",
+												"delete"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "Get Orders",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "60|BgQfvsJ6ivu7y7AUc3OknpRwMgzXmQIYPlQ5qHIJ",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/profile/orders",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"profile",
+										"orders"
+									],
+									"query": [
+										{
+											"key": "page",
+											"value": "",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Transactions",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "54|iqdgA6kMrj89qtIo3kssCmBy9brf24ldgMF3jCiM",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/profile/transactions",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"profile",
+										"transactions"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Auth",
+					"item": [
+						{
+							"name": "Me",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "48|W6SzB9uhpTeIDpe0ENx91xF5i8bOiIwbRHz8u8II",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": []
+								},
+								"url": {
+									"raw": "{{baseUrl}}/auth/me",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"auth",
+										"me"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Login",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											""
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "cellphone",
+											"value": "09100000000",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/auth/login",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"auth",
+										"login"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Check OTP",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											""
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "otp",
+											"value": "106028",
+											"type": "text"
+										},
+										{
+											"key": "login_token",
+											"value": "$2y$10$GMYfRF27HdtFihwy2ggnU.vq3rhGJBqxJeUUpa9jBkPrlALSLWiLy",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/auth/check-otp",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"auth",
+										"check-otp"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Resend OTP",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											""
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "login_token",
+											"value": "$2y$10$XGfi8s6ODIHB0MVL8iouI.15fEo76yQB4./Gw4LTH7FMIRvDKkpLu",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/auth/resend-otp",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"auth",
+										"resend-otp"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Logout",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "10|jVJKFkx8tDrpJGco0WNOdmklK2l2frIV5RR6BSXm",
+											"type": "string"
+										},
+										{
+											"key": "password",
+											"value": "{{accessToken}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": []
+								},
+								"url": {
+									"raw": "{{baseUrl}}/auth/logout",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"auth",
+										"logout"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Contact Us",
+					"item": [
+						{
+							"name": "Contact us",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "name",
+											"value": "cdd",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "csdc@gmail.com",
+											"type": "text"
+										},
+										{
+											"key": "subject",
+											"value": "llll",
+											"type": "text"
+										},
+										{
+											"key": "text",
+											"value": "kkkkkk",
+											"type": "text",
+											"disabled": true
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}/contact-us",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"contact-us"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:8000/api"
+		}
+	]
+}
