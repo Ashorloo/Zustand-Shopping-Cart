@@ -1,13 +1,10 @@
-import useCartStore from "../../store/cartStore";
+import useCart from "../../hooks/useCart";
 import useModalStore from "../../store/modalStore";
 
 function EditModal({ product }) {
   const openModal = useModalStore((state) => state.openModal);
-  const cartItems = useCartStore((state) => state.cart);
-  const decrement = useCartStore((state) => state.decrement);
-  const increment = useCartStore((state) => state.increment);
-  const addToCart = useCartStore((state) => state.addToCart);
-  const cartItem = cartItems.find((item) => item.id === product.id);
+  const { addToCart, cart, decrement, increment } = useCart();
+  const cartItem = cart.find((item) => item.id === product.id);
 
   return (
     <>
@@ -22,25 +19,23 @@ function EditModal({ product }) {
         </p>
       )}
       {cartItem ? (
-        <>
-          <div className="flex items-center gap-3 w-20 justify-center mx-auto mt-5">
-            <button
-              onClick={() => decrement(cartItem)}
-              className="w-7 h-7 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:bg-gray-50 transition text-sm"
-            >
-              -
-            </button>
-            <span className="text-gray-800 font-medium w-6 text-center text-sm">
-              {cartItem.quantity}
-            </span>
-            <button
-              onClick={() => increment(cartItem)}
-              className="w-7 h-7 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:bg-gray-50 transition text-sm"
-            >
-              +
-            </button>
-          </div>
-        </>
+        <div className="flex items-center gap-3 w-20 justify-center mx-auto mt-5">
+          <button
+            onClick={() => decrement(cartItem)}
+            className="w-7 h-7 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:bg-gray-50 transition text-sm"
+          >
+            -
+          </button>
+          <span className="text-gray-800 font-medium w-6 text-center text-sm">
+            {cartItem.quantity}
+          </span>
+          <button
+            onClick={() => increment(cartItem)}
+            className="w-7 h-7 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:bg-gray-50 transition text-sm"
+          >
+            +
+          </button>
+        </div>
       ) : (
         <div className="text-center">
           <button

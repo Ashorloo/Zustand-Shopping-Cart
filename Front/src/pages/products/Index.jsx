@@ -1,22 +1,39 @@
-import { useContext, useEffect } from "react";
-import ProductContext from "../../context/ProductContext";
 import ProductCard from "../../components/ProductCard";
 import LoadingComponent from "../../components/LoadingComponent";
+import useProducts from "../../hooks/useProducts";
+import useCart from "../../hooks/useCart";
 
 function Products() {
-  const { state, getProducts } = useContext(ProductContext);
-  useEffect(() => {
-    (async () => {
-      await getProducts();
-    })()
-  }, []);
+  const { addToCart } = useCart();
 
+  const { data: products = [], isLoading, error } = useProducts();
+  if (isLoading) {
+    return (
+      <div className="container mx-auto mt-15 px-4 sm:px-6 lg:px-8" dir="rtl">
+        <div className="flex justify-center">
+          <LoadingComponent />
+        </div>
+      </div>
+    );
+  }
+
+  if (error) {
+    return (
+      <div className="container mx-auto mt-15 px-4 sm:px-6 lg:px-8" dir="rtl">
+        <p className="bg-red-500 p-2 text-center text-white">{error.message}</p>
+      </div>
+    );
+  }
   return (
     <div className="container mx-auto mt-15 px-4 sm:px-6 lg:px-8" dir="rtl">
-      {state.fetch.loading && <div className="flex justify-center"><LoadingComponent /></div>}
-      {state.fetch.error && <p className="text-center text-white bg-red-500 p-2">{state.fetch.error}</p>}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5">
-        <ProductCard products={state.products} />
+        {products.map((product) => (
+          <ProductCard
+            key={product.id}
+            product={product}
+            addToCart={addToCart}
+          />
+        ))}
       </div>
     </div>
   );
